@@ -21,3 +21,12 @@ GET {{TodoApi_HostAddress}}/todoitems/1
 GET {{TodoApi_HostAddress}}/todoitems/2
 
 ###
+@id=0
+PUT {{TodoApi_HostAddress}}/todoitems/{{id}}
+Content-Type: application/json
+
+{
+  //Todo
+}
+
+###
